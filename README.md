@@ -162,7 +162,33 @@ visually dramatic and professionally composed.
 
 ## Basic Prompt
 
+
+https://github.com/user-attachments/assets/53daeb1f-2116-45f1-82d7-cd3822c0e339
+
+
+
+
 ## Advanced Prompt
+
+https://github.com/user-attachments/assets/0f164554-0900-4cc2-b090-de2a4367f45c
+
+## Screenshots:
+
+## Reference image 
+
+
+<img width="1343" height="776" alt="image" src="https://github.com/user-attachments/assets/8f4d8c01-cf53-482d-a002-b23f9cb987d4" />
+
+
+## Basic prompt and generated output.
+
+<img width="1920" height="1119" alt="Screenshot 2026-12-11 125823" src="https://github.com/user-attachments/assets/cf33a8ff-387c-45ed-ad36-ea7823504569" />
+
+
+## Final generated supercar advertisement.
+
+<img width="1920" height="1125" alt="Screenshot 2026-12-11 125936" src="https://github.com/user-attachments/assets/2ef1bbf5-46ac-42b4-a05d-b51bde65bf98" />
+
 
 
 ## Observations
@@ -200,9 +226,4 @@ The experiment highlighted how prompt refinement influences the visual quality, 
 
 A cinematic luxury supercar advertisement was generated using Google Gemini through text-to-video generation. Different prompting techniques, including basic prompting, descriptive prompting, scene-based prompting, and iterative refinement, were explored.
 
-**Screenshots:**
 
-- Basic prompt and generated output.
-- Refined prompt and generated output.
-- Final advanced prompt.
-- Final generated supercar advertisement.
