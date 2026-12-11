@@ -1,8 +1,9 @@
 # Ex.No.9 – Exploration of Prompting Techniques for Video Generation
 
-**Date:** 11.12.2026
+# Date: 11.12.2026 
 
-**Reg. No.:** 212225240067
+# Name : KAMLESH P
+# Reg. No.: 212225240067  
 
 ## Aim
 
@@ -47,7 +48,13 @@ performance with dramatic camera angles.
 
 ### 2. Refined Prompt
 ```text
-Create a realistic luxury supercar advertisement featuring a stunning metallic orange sports car.  Show the car inside a dark luxury garage with dramatic lighting and glowing headlights. Capture close-up shots of its aerodynamic body, front design, alloy wheels, and rear exhaust.  Show the car accelerating along a beautiful winding mountain road during golden hour. Use smooth tracking shots, aerial views, and dynamic camera movements.  The environment should include beautiful mountains, green valleys, dramatic sunlight, and realistic shadows. Maintain a premium automotive advertisement style with high visual quality.
+Create a realistic luxury supercar advertisement featuring a stunning metallic orange sports car.
+Show the car inside a dark luxury garage with dramatic lighting and glowing headlights.
+Capture close-up shots of its aerodynamic body, front design, alloy wheels, and rear exhaust.
+Show the car accelerating along a beautiful winding mountain road during golden hour.
+Use smooth tracking shots, aerial views, and dynamic camera movements.
+The environment should include beautiful mountains, green valleys,
+dramatic sunlight, and realistic shadows. Maintain a premium automotive advertisement style with high visual quality.
 ```
 
 ### 3. Final Advanced Prompt
@@ -152,6 +159,10 @@ visually dramatic and professionally composed.
 ## Output
 
 **Title:** UNLEASH THE BEAST – Luxury Supercar Advertisement
+
+## Basic Prompt
+
+## Advanced Prompt
 
 
 ## Observations
