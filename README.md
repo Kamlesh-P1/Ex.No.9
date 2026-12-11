@@ -1,53 +1,197 @@
-# Ex.No.9 Exploration of Prompting Techniques for Video Generation
+# Ex.No.9 – Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+**Date:** 11.12.2026
 
-# Aim:
-To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
-## Procedure:
-1.	Analyze the Generated Video:
-○	Examine the Video carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the Video. For example, if the Video shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the Video has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the Video. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Video:
-○	Use the crafted prompt to generate the Video in a text-to-Video model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Video with the Original:
-○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-Tools/LLMs for Video Generation:
-●	DALL·E (by OpenAI): A text-to-Video generation tool capable of creating detailed Videos from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating Videos from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative Videos based on text descriptions.
-○	Website: MidJourney
+**Reg. No.:** 212225240067
 
-# Instructions:
-1.	Examine the Given Video: Study the Video to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the Video (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an Video generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original Video.
-6.	Save and Document: Save the generated Video and document your prompt alongside any observations on how the output compares to the original.
+## Aim
 
-# Deliverables:
-1.	The Original Video: Provided Video for reference.
-2.	The Final Generated Video: The Video created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+To explore different prompting techniques using Google Gemini for AI video generation. The objective is to create an attractive and realistic cinematic supercar advertisement using basic, refined, and advanced prompts and evaluate how prompt refinement influences the generated video.
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
+## Scenario Selected
+
+**UNLEASH THE BEAST – Luxury Supercar Advertisement**
+
+The selected scenario features a stunning metallic orange luxury sports car driving through a beautiful mountain road during sunset. The video showcases the car's aerodynamic design, stylish headlights, powerful acceleration, and premium appearance using cinematic camera movements, dramatic lighting, and realistic visual effects.
+
+## Tool Used
+
+- **AI Tool:** Google Gemini
+- **Feature:** AI Video Generation
+- **Generation Method:** Text-to-Video Generation
+
+## Procedure
+
+1. Open Google Gemini and access the video generation feature.
+2. Select a luxury supercar advertisement as the video concept.
+3. Identify the important visual elements, including car design, colour, lighting, environment, and camera movements.
+4. Create a basic prompt describing the supercar and its surroundings.
+5. Refine the prompt by adding details about the car's appearance, environment, lighting, and atmosphere.
+6. Create an advanced prompt with multiple scenes and cinematic camera instructions.
+7. Enter the final prompt into Gemini and generate the video.
+8. Observe the generated video and evaluate its visual quality and realism.
+9. Refine the prompt if necessary and generate an improved version.
+10. Save the final generated video and document the observations.
+
+## Prompts Used
+
+### 1. Basic Prompt
+
+```text
+Create a cinematic advertisement video featuring
+a beautiful metallic orange luxury supercar
+driving on a scenic mountain road during sunset.
+Show its stylish design, headlights, and powerful
+performance with dramatic camera angles.
+```
+
+### 2. Refined Prompt
+```text
+Create a realistic luxury supercar advertisement featuring a stunning metallic orange sports car.  Show the car inside a dark luxury garage with dramatic lighting and glowing headlights. Capture close-up shots of its aerodynamic body, front design, alloy wheels, and rear exhaust.  Show the car accelerating along a beautiful winding mountain road during golden hour. Use smooth tracking shots, aerial views, and dynamic camera movements.  The environment should include beautiful mountains, green valleys, dramatic sunlight, and realistic shadows. Maintain a premium automotive advertisement style with high visual quality.
+```
+
+### 3. Final Advanced Prompt
+
+```text
+Create a breathtaking luxury automotive
+advertisement featuring a stunning metallic
+orange high-performance supercar.
+
+SCENE 1 – DRAMATIC INTRODUCTION:
+Begin with a cinematic close-up of the car's
+headlights slowly turning on inside a dark
+luxury underground garage. Show detailed
+reflections across the glossy orange bodywork.
+Slowly move the camera towards the front grille,
+revealing its aggressive aerodynamic design.
+
+SCENE 2 – THE ENGINE COMES ALIVE:
+Show close-up shots of the engine starting,
+rear exhaust, and LED taillights. The car
+accelerates out of the garage onto an open road.
+Capture realistic acceleration and motion.
+
+SCENE 3 – HIGH-SPEED MOUNTAIN DRIVE:
+Show the supercar driving along a spectacular
+winding mountain road during golden hour.
+Surround the road with enormous mountains,
+green valleys, and dramatic landscapes.
+Capture the car taking smooth corners using
+dynamic tracking shots, low-angle movements,
+and aerial drone shots.
+
+SCENE 4 – CINEMATIC CLOSE-UP:
+Capture extreme close-ups of the spinning
+alloy wheels, aerodynamic side profile,
+headlights, and rear design. The camera
+smoothly tracks alongside the moving car.
+Golden sunlight reflects beautifully across
+the orange bodywork.
+
+SCENE 5 – EPIC FINAL REVEAL:
+The supercar comes to a controlled stop at a
+scenic mountain viewpoint overlooking a
+beautiful sunset. The camera slowly circles
+around the vehicle, revealing its complete
+design. The headlights glow dramatically
+as the sky turns orange and purple.
+
+End with a powerful front-facing hero shot
+of the supercar.
+
+VISUAL STYLE:
+- Ultra-realistic luxury automotive commercial.
+- Premium Hollywood cinematography.
+- 4K cinematic visual appearance.
+- Metallic orange glossy paint with realistic
+  reflections.
+- Golden-hour sunlight and dramatic shadows.
+- Smooth slow-motion shots.
+- Dynamic drone and tracking camera movements.
+- Professional automotive advertisement style.
+- Rich contrast and cinematic colour grading.
+
+CAMERA AND MOTION:
+Use smooth cinematic tracking shots, low-angle
+shots, close-up details, aerial drone views,
+and controlled slow-motion sequences.
+Maintain realistic vehicle physics, natural
+steering, accurate wheel rotation, and
+consistent car design.
+
+IMPORTANT:
+Maintain exactly the same orange supercar
+appearance throughout every scene. Do not
+change its body shape, colour, wheels, or
+design. Avoid distorted wheels, unrealistic
+driving physics, flickering, and artificial
+reflections.
+
+The final result should look like an expensive
+international luxury supercar advertisement.
+```
+
+### 4. Prompt Refinement
+
+```text
+Enhance this supercar advertisement to look
+like a premium international automotive
+commercial.
+
+Improve the metallic orange paint reflections,
+realistic wheel rotation, road interaction,
+cinematic lighting, camera tracking, and
+natural vehicle movement.
+
+Maintain exactly the same orange supercar
+design throughout the video. Make every shot
+visually dramatic and professionally composed.
+```
+
+
+## Output
+
+**Title:** UNLEASH THE BEAST – Luxury Supercar Advertisement
+
+
+## Observations
+
+- The basic prompt described a luxury supercar driving on a mountain road.
+- The refined prompt included additional details about the car, environment, and lighting.
+- The advanced prompt introduced multiple scenes to create a structured advertisement.
+- Camera movement instructions helped describe the intended cinematic appearance.
+- Detailed visual descriptions helped communicate the desired car design and atmosphere.
+- Prompt refinement provided opportunities to improve the generated output.
+
+## Comparison Report
+
+| Feature      | Basic Prompt          | Advanced Prompt                     |
+| ------------ | --------------------- | ----------------------------------- |
+| Main Subject | black supercar        | Orange supercar                     |
+| Colour       | black                 | Metallic orange                     |
+| Background   | Mountain road         | Garage and mountain landscape       |
+| Lighting     | Sunset                | Dramatic and golden-hour lighting   |
+| Camera       | General shots         | Close-up, tracking and aerial shots |
+| Movement     | Driving               | Acceleration and controlled driving |
+| Details      | Basic                 | Highly detailed                     |
+| Style        | General advertisement | Cinematic luxury commercial         |
+
+
+
+## Conclusion
+
+This experiment demonstrated the importance of prompt engineering in AI video generation. By gradually improving prompts with detailed descriptions, scene arrangements, camera movements, lighting conditions, and visual styles, a more attractive and realistic supercar advertisement could be created.
+
+The experiment highlighted how prompt refinement influences the visual quality, consistency, and overall appearance of AI-generated videos.
+
+
+## Result
+
+A cinematic luxury supercar advertisement was generated using Google Gemini through text-to-video generation. Different prompting techniques, including basic prompting, descriptive prompting, scene-based prompting, and iterative refinement, were explored.
+
+**Screenshots:**
+
+- Basic prompt and generated output.
+- Refined prompt and generated output.
+- Final advanced prompt.
+- Final generated supercar advertisement.
